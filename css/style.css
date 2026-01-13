@@ -1,0 +1,126 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 15px;
+}
+
+.navbarmenu {
+    list-style-type: none;
+    text-align: center;
+}
+
+.navbarmenu li {
+    display: inline;
+    margin-right: 30px;
+}
+
+.navbarmenu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbarmenu li a:hover {
+    color: #4CAF50;
+}
+
+.home {
+    text-align: center;
+    margin-top: 50px;
+    background-color: white;
+    padding: 50px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.home h1 {
+    color: #333;
+    font-size: 36px;
+}
+
+.profile {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.profile img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #4CAF50;
+    object-fit: cover;
+}
+
+.profile p {
+    font-size: 16px;
+    color: #555;
+    margin: 10px 0;
+}
+
+.nilai-mapel {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nilai-mapel h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+.rangking {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.rangking h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.rangking p {
+    font-size: 18px;
+    color: #555;
+}
